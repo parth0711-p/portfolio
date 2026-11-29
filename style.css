@@ -1,7 +1,5 @@
 
-/* =================================
-   1. BASIC SETTINGS
-================================= */
+/* ===== RESET ===== */
 
 * {
     margin: 0;
@@ -15,11 +13,10 @@ html {
 }
 
 body {
-    background-color: #17191e;
+    background: #17191e;
     color: #eeeeee;
     font-family: 'DM Sans', Arial, sans-serif;
     line-height: 1.6;
-    overflow-x: hidden;
 }
 
 img {
@@ -32,14 +29,12 @@ a {
 }
 
 
-/* =================================
-   2. HEADER AND NAVBAR
-================================= */
+/* ===== HEADER ===== */
 
 .header {
     width: 100%;
     padding: 20px 7%;
-    background-color: #17191e;
+    background: #17191e;
     border-bottom: 1px solid #383c43;
 }
 
@@ -53,8 +48,9 @@ a {
 .logo {
     color: #8da9c4;
     font-size: 25px;
-    font-weight: 700;
+    font-weight: bold;
     text-decoration: none;
+    white-space: nowrap;
 }
 
 .nav-links {
@@ -67,7 +63,6 @@ a {
 .nav-links a {
     color: #eeeeee;
     text-decoration: none;
-    font-size: 15px;
 }
 
 .nav-links a:hover {
@@ -75,9 +70,7 @@ a {
 }
 
 
-/* =================================
-   3. COMMON SECTION SETTINGS
-================================= */
+/* ===== COMMON SECTIONS ===== */
 
 .section {
     padding: 75px 7%;
@@ -86,7 +79,11 @@ a {
 .section-title {
     font-family: 'Playfair Display', Georgia, serif;
     font-size: 36px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    color: #8da9c4;
 }
 
 .section-subtitle {
@@ -94,21 +91,15 @@ a {
     margin-bottom: 30px;
 }
 
-.section-title span {
-    color: #8da9c4;
-}
 
-
-/* =================================
-   4. HERO SECTION
-================================= */
+/* ===== HERO ===== */
 
 .hero {
-    min-height: 85vh;
+    min-height: 80vh;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 50px;
+    gap: 45px;
 }
 
 .hero-text {
@@ -120,7 +111,7 @@ a {
     font-family: 'Playfair Display', Georgia, serif;
     font-size: clamp(38px, 5vw, 58px);
     line-height: 1.2;
-    margin: 15px 0;
+    margin: 12px 0;
 }
 
 .hero-text h1 span {
@@ -130,36 +121,24 @@ a {
 .hero-text h2 {
     color: #8da9c4;
     font-size: 23px;
-    font-weight: 500;
+    font-weight: normal;
     margin-bottom: 15px;
 }
 
 .hero-text p {
     color: #b5b5b5;
-    max-width: 600px;
     margin-bottom: 20px;
 }
 
-.hero-text a {
-    display: inline-block;
-    padding: 11px 23px;
-    background-color: #8da9c4;
-    color: #17191e;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: 600;
-}
-
-.hero-text a:hover {
-    background-color: #b0c5d9;
-    transform: translateY(-3px);
+.changing-text {
+    color: #8da9c4;
 }
 
 .hero-image {
     flex: 1;
+    min-width: 0;
     display: flex;
     justify-content: center;
-    min-width: 0;
 }
 
 .hero-image img {
@@ -171,24 +150,71 @@ a {
 }
 
 
-/* =================================
-   5. ABOUT SECTION
-================================= */
+/* ===== BUTTONS ===== */
+
+/* Hero button */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 25px;
+    margin-top: 10px;
+    background: #8da9c4;
+    color: #17191e !important;
+    border: 1px solid #8da9c4;
+    border-radius: 5px;
+    text-decoration: none !important;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    visibility: visible;
+    opacity: 1;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #b0c5d9;
+    border-color: #b0c5d9;
+    transform: translateY(-3px);
+}
+
+/* Form submit button */
+
+.contact-form button,
+button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #8da9c4;
+    color: #17191e;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover,
+button:hover {
+    background: #b0c5d9;
+}
+
+
+/* ===== ABOUT ===== */
 
 .about {
-    background-color: #1b1e24;
+    background: #1b1e24;
 }
 
 .about p {
-    color: #b5b5b5;
     max-width: 850px;
+    color: #b5b5b5;
     margin-bottom: 15px;
 }
 
 
-/* =================================
-   6. SKILLS SECTION
-================================= */
+/* ===== SKILLS ===== */
 
 .skills-grid {
     display: grid;
@@ -197,10 +223,11 @@ a {
 }
 
 .skill-card {
-    background-color: #22252b;
+    background: #22252b;
     border: 1px solid #383c43;
     padding: 25px;
     border-radius: 9px;
+    min-width: 0;
     transition: 0.3s ease;
 }
 
@@ -212,7 +239,6 @@ a {
 .skill-card h3 {
     color: #8da9c4;
     margin-bottom: 12px;
-    font-size: 20px;
 }
 
 .skill-card p {
@@ -220,12 +246,10 @@ a {
 }
 
 
-/* =================================
-   7. PROJECTS SECTION
-================================= */
+/* ===== PROJECTS ===== */
 
 .projects {
-    background-color: #1b1e24;
+    background: #1b1e24;
 }
 
 .projects-grid {
@@ -235,12 +259,12 @@ a {
 }
 
 .project-card {
-    background-color: #22252b;
+    background: #22252b;
     border: 1px solid #383c43;
     padding: 27px;
     border-radius: 9px;
-    transition: 0.3s ease;
     min-width: 0;
+    transition: 0.3s ease;
 }
 
 .project-card:hover {
@@ -249,8 +273,6 @@ a {
 }
 
 .project-card h3 {
-    color: #eeeeee;
-    font-size: 21px;
     margin-bottom: 12px;
 }
 
@@ -269,11 +291,10 @@ a {
 }
 
 
-/* =================================
-   8. CONTACT SECTION
-================================= */
+/* ===== CONTACT ===== */
 
 .contact-form {
+    width: 100%;
     max-width: 700px;
     display: flex;
     flex-direction: column;
@@ -282,14 +303,13 @@ a {
 
 .contact-form label {
     color: #eeeeee;
-    font-weight: 500;
 }
 
 .contact-form input,
 .contact-form textarea {
     width: 100%;
     padding: 13px;
-    background-color: #22252b;
+    background: #22252b;
     border: 1px solid #383c43;
     border-radius: 5px;
     color: white;
@@ -304,41 +324,22 @@ a {
 }
 
 .contact-form textarea {
-    resize: vertical;
     min-height: 130px;
-}
-
-.contact-form button {
-    padding: 13px;
-    background-color: #8da9c4;
-    color: #17191e;
-    border: none;
-    border-radius: 5px;
-    font-size: 16px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.3s ease;
-}
-
-.contact-form button:hover {
-    background-color: #b0c5d9;
+    resize: vertical;
 }
 
 
-/* =================================
-   9. FOOTER
-================================= */
+/* ===== FOOTER ===== */
 
 .footer {
     padding: 25px 7%;
-    background-color: #17191e;
+    background: #17191e;
     border-top: 1px solid #383c43;
-    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
     color: #b5b5b5;
-}
-
-.footer p {
-    margin: 5px 0;
 }
 
 .footer a {
@@ -346,10 +347,12 @@ a {
     text-decoration: none;
 }
 
+.footer a:hover {
+    color: #b0c5d9;
+}
 
-/* =================================
-   10. TABLET RESPONSIVE
-================================= */
+
+/* ===== TABLET ===== */
 
 @media (max-width: 900px) {
 
@@ -361,31 +364,20 @@ a {
         padding: 60px 5%;
     }
 
-    .hero {
-        gap: 25px;
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .hero-image img {
         width: 260px;
         height: 340px;
     }
-
-    .skills-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
 }
 
 
-/* =================================
-   11. MOBILE RESPONSIVE
-================================= */
+/* ===== MOBILE ===== */
 
 @media (max-width: 600px) {
-
-    body {
-        font-size: 15px;
-    }
 
     .header {
         padding: 16px 5%;
@@ -396,15 +388,10 @@ a {
         gap: 15px;
     }
 
-    .logo {
-        font-size: 23px;
-    }
-
     .nav-links {
-        width: 100%;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 10px 18px;
+        gap: 10px 16px;
     }
 
     .nav-links a {
@@ -423,8 +410,8 @@ a {
         min-height: auto;
         flex-direction: column;
         text-align: center;
-        padding: 55px 6%;
-        gap: 35px;
+        padding: 50px 6%;
+        gap: 30px;
     }
 
     .hero-text {
@@ -433,10 +420,6 @@ a {
 
     .hero-text h1 {
         font-size: 38px;
-    }
-
-    .hero-text h2 {
-        font-size: 20px;
     }
 
     .hero-text p {
@@ -453,6 +436,10 @@ a {
         height: 310px;
     }
 
+    .btn {
+        margin: 12px auto;
+    }
+
     .skills-grid,
     .projects-grid {
         grid-template-columns: 1fr;
@@ -465,19 +452,18 @@ a {
     }
 
     .contact-form {
-        width: 100%;
+        max-width: 100%;
     }
 
     .footer {
+        flex-direction: column;
+        text-align: center;
         padding: 22px 6%;
     }
-
 }
 
 
-/* =================================
-   12. SMALL MOBILE RESPONSIVE
-================================= */
+/* ===== SMALL PHONES ===== */
 
 @media (max-width: 360px) {
 
@@ -501,5 +487,4 @@ a {
     .section-title {
         font-size: 26px;
     }
-
 }
