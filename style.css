@@ -1,5 +1,7 @@
 
-/* ===== RESET ===== */
+/* =====================================
+   1. BASIC SETTINGS
+===================================== */
 
 * {
     margin: 0;
@@ -9,14 +11,15 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 30px;
+    scroll-padding-top: 85px;
 }
 
 body {
-    background: #17191e;
+    background-color: #17191e;
     color: #eeeeee;
-    font-family: 'DM Sans', Arial, sans-serif;
+    font-family: Arial, sans-serif;
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
 img {
@@ -25,29 +28,33 @@ img {
 }
 
 a {
-    transition: 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 
-/* ===== HEADER ===== */
+/* =====================================
+   2. HEADER AND NAVBAR
+===================================== */
 
 .header {
     width: 100%;
-    padding: 20px 7%;
-    background: #17191e;
-    border-bottom: 1px solid #383c43;
+    padding: 18px 7%;
+    background-color: #17191e;
+    border-bottom: 1px solid #343840;
 }
 
 .navbar {
+    max-width: 1400px;
+    margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    gap: 25px;
 }
 
 .logo {
-    color: #8da9c4;
-    font-size: 25px;
+    color: #eeeeee;
+    font-size: 21px;
     font-weight: bold;
     text-decoration: none;
     white-space: nowrap;
@@ -56,50 +63,54 @@ a {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 28px;
     list-style: none;
 }
 
 .nav-links a {
     color: #eeeeee;
     text-decoration: none;
+    font-size: 16px;
 }
 
 .nav-links a:hover {
-    color: #8da9c4;
+    color: #91aecb;
 }
 
 
-/* ===== COMMON SECTIONS ===== */
+/* =====================================
+   3. COMMON SECTION
+===================================== */
 
 .section {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
     padding: 75px 7%;
 }
 
 .section-title {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: 36px;
+    font-size: 30px;
     margin-bottom: 12px;
-}
-
-.section-title span {
-    color: #8da9c4;
+    color: #eeeeee;
 }
 
 .section-subtitle {
     color: #b5b5b5;
-    margin-bottom: 30px;
+    margin-bottom: 28px;
 }
 
 
-/* ===== HERO ===== */
+/* =====================================
+   4. HERO SECTION
+===================================== */
 
 .hero {
-    min-height: 80vh;
+    min-height: 590px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 45px;
+    gap: 50px;
 }
 
 .hero-text {
@@ -107,149 +118,143 @@ a {
     min-width: 0;
 }
 
+.hero-text p:first-child {
+    color: #eeeeee;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
 .hero-text h1 {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(38px, 5vw, 58px);
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 56px);
     line-height: 1.2;
-    margin: 12px 0;
-}
-
-.hero-text h1 span {
-    color: #8da9c4;
-}
-
-.hero-text h2 {
-    color: #8da9c4;
-    font-size: 23px;
-    font-weight: normal;
     margin-bottom: 15px;
 }
 
-.hero-text p {
-    color: #b5b5b5;
-    margin-bottom: 20px;
+.hero-text h1 span {
+    color: #91aecb;
 }
 
-.changing-text {
-    color: #8da9c4;
+.hero-text h2 {
+    font-size: 22px;
+    font-weight: normal;
+    color: #91aecb;
+    margin-bottom: 12px;
+}
+
+.hero-text p {
+    color: #c3c6cc;
+    margin-bottom: 15px;
 }
 
 .hero-image {
-    flex: 1;
-    min-width: 0;
+    flex: 0 0 260px;
     display: flex;
     justify-content: center;
 }
 
 .hero-image img {
-    width: 300px;
-    height: 380px;
+    width: 260px;
+    height: 370px;
     object-fit: cover;
+    object-position: center;
     border-radius: 12px;
-    border: 2px solid #383c43;
+    border: 1px solid #414751;
 }
 
 
-/* ===== BUTTONS ===== */
+/* =====================================
+   5. BUTTONS
+===================================== */
 
-/* Hero button */
-
+a.btn,
+button.btn,
 .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 25px;
-    margin-top: 10px;
-    background: #8da9c4;
-    color: #17191e !important;
-    border: 1px solid #8da9c4;
-    border-radius: 5px;
-    text-decoration: none !important;
-    font-size: 16px;
-    font-weight: 600;
-    cursor: pointer;
+    display: inline-block;
     visibility: visible;
     opacity: 1;
-    transition: 0.3s ease;
+    padding: 12px 25px;
+    margin-top: 12px;
+
+    background-color: #91aecb;
+    color: #17191e !important;
+
+    border: 1px solid #91aecb;
+    border-radius: 5px;
+
+    text-decoration: none !important;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
+a.btn:hover,
+button.btn:hover,
 .btn:hover {
-    background: #b0c5d9;
-    border-color: #b0c5d9;
+    background-color: #b1c8df;
+    border-color: #b1c8df;
+    color: #17191e !important;
     transform: translateY(-3px);
 }
 
-/* Form submit button */
 
-.contact-form button,
-button {
-    display: inline-block;
-    padding: 12px 22px;
-    background: #8da9c4;
-    color: #17191e;
-    border: none;
-    border-radius: 5px;
-    font-size: 16px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.3s ease;
-}
-
-.contact-form button:hover,
-button:hover {
-    background: #b0c5d9;
-}
-
-
-/* ===== ABOUT ===== */
+/* =====================================
+   6. ABOUT SECTION
+===================================== */
 
 .about {
-    background: #1b1e24;
+    background-color: #1c1f25;
 }
 
 .about p {
-    max-width: 850px;
-    color: #b5b5b5;
-    margin-bottom: 15px;
+    color: #c3c6cc;
+    max-width: 1000px;
 }
 
 
-/* ===== SKILLS ===== */
+/* =====================================
+   7. SKILLS SECTION
+===================================== */
 
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    gap: 20px;
 }
 
 .skill-card {
-    background: #22252b;
-    border: 1px solid #383c43;
-    padding: 25px;
+    background-color: #22252c;
+    border: 1px solid #303640;
     border-radius: 9px;
+    padding: 25px;
     min-width: 0;
-    transition: 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .skill-card:hover {
     transform: translateY(-5px);
-    border-color: #8da9c4;
+    border-color: #91aecb;
 }
 
 .skill-card h3 {
-    color: #8da9c4;
+    color: #91aecb;
+    font-size: 19px;
     margin-bottom: 12px;
 }
 
 .skill-card p {
-    color: #b5b5b5;
+    color: #c3c6cc;
 }
 
 
-/* ===== PROJECTS ===== */
+/* =====================================
+   8. PROJECTS SECTION
+===================================== */
 
-.projects {
-    background: #1b1e24;
+#projects {
+    background-color: #1c1f25;
 }
 
 .projects-grid {
@@ -259,100 +264,132 @@ button:hover {
 }
 
 .project-card {
-    background: #22252b;
-    border: 1px solid #383c43;
-    padding: 27px;
+    background-color: #22252c;
+    border: 1px solid #303640;
     border-radius: 9px;
+    padding: 26px;
     min-width: 0;
-    transition: 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .project-card:hover {
     transform: translateY(-5px);
-    border-color: #8da9c4;
+    border-color: #91aecb;
 }
 
 .project-card h3 {
+    color: #eeeeee;
+    font-size: 20px;
     margin-bottom: 12px;
 }
 
 .project-card p {
-    color: #b5b5b5;
-    margin-bottom: 18px;
+    color: #c3c6cc;
+    margin-bottom: 15px;
 }
 
 .project-tag {
     display: inline-block;
-    color: #8da9c4;
+    color: #91aecb;
     font-size: 13px;
-    padding: 5px 12px;
-    border: 1px solid #8da9c4;
+    border: 1px solid #91aecb;
     border-radius: 20px;
+    padding: 4px 12px;
 }
 
 
-/* ===== CONTACT ===== */
+/* =====================================
+   9. CONTACT SECTION
+===================================== */
+
+.contact {
+    background-color: #17191e;
+}
 
 .contact-form {
     width: 100%;
-    max-width: 700px;
+    max-width: 750px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
 }
 
 .contact-form label {
     color: #eeeeee;
+    font-size: 15px;
+    margin-top: 5px;
 }
 
 .contact-form input,
 .contact-form textarea {
     width: 100%;
-    padding: 13px;
-    background: #22252b;
-    border: 1px solid #383c43;
+    padding: 13px 14px;
+
+    background-color: #22252c;
+    color: #eeeeee;
+
+    border: 1px solid #383e48;
     border-radius: 5px;
-    color: white;
-    font-family: inherit;
+
+    font-family: Arial, sans-serif;
     font-size: 15px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #9299a3;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
-    border-color: #8da9c4;
+    border-color: #91aecb;
 }
 
 .contact-form textarea {
-    min-height: 130px;
     resize: vertical;
+    min-height: 130px;
+}
+
+.contact-form button.btn {
+    width: 100%;
+    margin-top: 5px;
 }
 
 
-/* ===== FOOTER ===== */
+/* =====================================
+   10. FOOTER
+===================================== */
 
 .footer {
+    width: 100%;
     padding: 25px 7%;
-    background: #17191e;
-    border-top: 1px solid #383c43;
+    background-color: #17191e;
+    border-top: 1px solid #343840;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 15px;
+    gap: 20px;
+}
+
+.footer p {
     color: #b5b5b5;
 }
 
 .footer a {
-    color: #8da9c4;
+    color: #91aecb;
     text-decoration: none;
 }
 
 .footer a:hover {
-    color: #b0c5d9;
+    color: #b1c8df;
 }
 
 
-/* ===== TABLET ===== */
+/* =====================================
+   11. TABLET RESPONSIVE
+===================================== */
 
 @media (max-width: 900px) {
 
@@ -364,18 +401,30 @@ button:hover {
         padding: 60px 5%;
     }
 
+    .hero {
+        gap: 25px;
+        min-height: 520px;
+    }
+
+    .hero-image {
+        flex-basis: 220px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 320px;
+    }
+
     .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .hero-image img {
-        width: 260px;
-        height: 340px;
-    }
 }
 
 
-/* ===== MOBILE ===== */
+/* =====================================
+   12. MOBILE RESPONSIVE
+===================================== */
 
 @media (max-width: 600px) {
 
@@ -385,13 +434,14 @@ button:hover {
 
     .navbar {
         flex-direction: column;
-        gap: 15px;
+        gap: 14px;
     }
 
     .nav-links {
+        width: 100%;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 10px 16px;
+        gap: 10px 18px;
     }
 
     .nav-links a {
@@ -399,18 +449,19 @@ button:hover {
     }
 
     .section {
-        padding: 48px 6%;
+        padding: 45px 6%;
     }
 
     .section-title {
-        font-size: 29px;
+        font-size: 27px;
     }
 
     .hero {
         min-height: auto;
         flex-direction: column;
         text-align: center;
-        padding: 50px 6%;
+        padding-top: 55px;
+        padding-bottom: 55px;
         gap: 30px;
     }
 
@@ -419,25 +470,25 @@ button:hover {
     }
 
     .hero-text h1 {
-        font-size: 38px;
+        font-size: 37px;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
     }
 
     .hero-text p {
-        margin-left: auto;
-        margin-right: auto;
+        font-size: 15px;
     }
 
     .hero-image {
+        flex: none;
         width: 100%;
     }
 
     .hero-image img {
-        width: 240px;
-        height: 310px;
-    }
-
-    .btn {
-        margin: 12px auto;
+        width: 230px;
+        height: 300px;
     }
 
     .skills-grid,
@@ -460,10 +511,13 @@ button:hover {
         text-align: center;
         padding: 22px 6%;
     }
+
 }
 
 
-/* ===== SMALL PHONES ===== */
+/* =====================================
+   13. SMALL MOBILE
+===================================== */
 
 @media (max-width: 360px) {
 
@@ -476,15 +530,16 @@ button:hover {
     }
 
     .hero-text h1 {
-        font-size: 33px;
+        font-size: 32px;
     }
 
     .hero-image img {
-        width: 215px;
+        width: 210px;
         height: 280px;
     }
 
     .section-title {
-        font-size: 26px;
+        font-size: 25px;
     }
+
 }
